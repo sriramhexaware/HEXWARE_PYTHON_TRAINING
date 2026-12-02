@@ -1,0 +1,52 @@
+Task - 1
+
+--------------------------------------------------
+Original tickets : 5
+Unique tickets   : 3
+Duplicates removed: 2
+
+Task - 2
+
+Tickets sorted by priority, creation time and ticket number
+---------------------------------------------------------------------------
+Ticket: 102 | Priority: 5 | Created: 2026-11-30 09:10:00 | User: Bala
+Ticket: 104 | Priority: 5 | Created: 2026-11-30 09:10:00 | User: Divya
+Ticket: 105 | Priority: 5 | Created: 2026-11-30 09:20:00 | User: Esha
+Ticket: 103 | Priority: 4 | Created: 2026-11-30 09:30:00 | User: Charan
+Ticket: 101 | Priority: 3 | Created: 2026-11-30 09:00:00 | User: Arun
+Ticket: 106 | Priority: 3 | Created: 2026-11-30 09:15:00 | User: Farhan
+
+Task - 3
+
+Ticket Serving Order
+------------------------------------------------------------
+Ticket: 103 | User: Charan | Priority: 5 | Created: 2026-11-30 09:10:00
+Ticket: 105 | User: Esha | Priority: 5 | Created: 2026-11-30 09:10:00
+Ticket: 101 | User: Arun | Priority: 5 | Created: 2026-11-30 09:20:00
+Ticket: 104 | User: Divya | Priority: 4 | Created: 2026-11-30 09:30:00
+Ticket: 102 | User: Bala | Priority: 3 | Created: 2026-11-30 09:10:00
+Ticket: 106 | User: Farhan | Priority: 2 | Created: 2026-11-30 09:15:00
+
+Task - 4
+
+TICKETS PER CATEGORY
+-----------------------------------
+Account     : 2
+Billing     : 3
+Delivery    : 1
+Technical   : 4
+
+TICKETS PER USER
+-----------------------------------
+Arun        : [101, 104, 108]
+Bala        : [102, 105, 110]
+Charan      : [103, 107]
+Esha        : [106, 109]
+
+Task - 5
+
+Unresolved Tickets:
+Ticket: 101 | User: Arun | Summary: Login issue
+Ticket: 103 | User: Charan | Summary: App crashing
+Ticket: 105 | User: Arun | Summary: Network issue
+
