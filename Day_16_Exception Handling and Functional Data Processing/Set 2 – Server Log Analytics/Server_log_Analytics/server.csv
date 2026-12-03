@@ -1,0 +1,51 @@
+timestamp,level,service,message,response_time
+2026-12-03 10:01:12,INFO,Auth,Login successful,120
+2026-12-03 10:02:15,ERROR,Auth,Invalid credentials,150
+2026-12-03 10:03:20,ERROR,Payment,Payment failed,300
+2026-12-03 10:04:10,INFO,Order,Order created,100
+2026-12-03 11:01:30,ERROR,Auth,Token expired,200
+2026-12-03 11:02:45,ERROR,Payment,Payment timeout,500
+INVALID LOG RECORD
+2026-12-03 11:04:12,INFO,Order,Order updated,180
+2026-12-03 12:01:55,ERROR,Inventory,Stock unavailable,350
+2026-12-03 12:02:30,INFO,Auth,Logout successful,90
+2026-12-03 12:03:45,ERROR,Payment,Refund failed,450
+2026-12-03 12:10:22,INFO,Auth,Logout successful,71
+2026-12-03 12:17:06,INFO,Payment,Payment processed,242
+2026-12-03 12:19:25,INFO,Auth,Password reset requested,234
+2026-12-03 12:20:42,WARN,Payment,High latency detected,422
+2026-12-03 12:26:09,ERROR,Inventory,Stock unavailable,258
+2026-12-03 12:26:49,ERROR,Auth,Token expired,177
+2026-12-03 12:29:13,WARN,Inventory,Low stock threshold reached,217
+INVALID LOG RECORD
+2026-12-03 12:29:51,WARN,Payment,High latency detected,450
+2026-12-03 12:36:22,WARN,Payment,High latency detected,507
+2026-12-03 12:38:39,INFO,Inventory,Stock reserved,160
+2026-12-03 12:41:26,INFO,Auth,Login successful,100
+2026-12-03 12:47:48,ERROR,Inventory,Stock unavailable,337
+2026-12-03 12:50:35,INFO,Auth,Password reset requested,167
+2026-12-03 12:57:30,INFO,Order,Order updated,133
+2026-12-03 12:58:42,ERROR,Order,Order cancellation failed,224
+2026-12-03 13:02:10,INFO,Order,Order shipped,187
+2026-12-03 13:04:50,ERROR,Auth,Invalid credentials,203
+2026-12-03 13:09:10,WARN,Payment,High latency detected,431
+2026-12-03 13:12:48,ERROR,Auth,Token expired,220
+INVALID LOG RECORD
+2026-12-03 13:15:43,INFO,Order,Order shipped,183
+2026-12-03 13:17:46,ERROR,Auth,Token expired,155
+2026-12-03 13:23:49,ERROR,Payment,Refund failed,547
+2026-12-03 13:26:42,ERROR,Auth,Token expired,179
+2026-12-03 13:34:30,INFO,Auth,Logout successful,94
+2026-12-03 13:37:17,INFO,Inventory,Stock reserved,166
+2026-12-03 13:44:49,INFO,Order,Order shipped,130
+2026-12-03 13:48:23,INFO,Order,Order shipped,136
+2026-12-03 13:54:31,INFO,Payment,Payment processed,198
+2026-12-03 14:00:07,ERROR,Payment,Payment failed,386
+2026-12-03 14:06:45,ERROR,Payment,Refund failed,391
+2026-12-03 14:11:06,ERROR,Order,Order cancellation failed,269
+INVALID LOG RECORD
+2026-12-03 14:16:58,WARN,Payment,High latency detected,456
+2026-12-03 14:23:13,INFO,Order,Order updated,227
+2026-12-03 14:30:11,ERROR,Auth,Invalid credentials,139
+2026-12-03 14:37:36,ERROR,Auth,Invalid credentials,213
+2026-12-03 14:40:42,ERROR,Order,Order cancellation failed,268
